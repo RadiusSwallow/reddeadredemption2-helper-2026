@@ -1,0 +1,14 @@
+{
+  "build": "wrdn-8fc157",
+  "stack": [
+    "go",
+    "javascript",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 468
+}
