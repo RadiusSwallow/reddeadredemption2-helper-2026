@@ -1,0 +1,7 @@
+# wrdn-8fc157
+Thumbs.db
+obj/
+*.log
+node_modules/
+*.user
+bin/
