@@ -1,0 +1,16 @@
+[project]
+name = "reddeadredemption2-helper-2026"
+version = "0.3.0"
+description = "Sample preset printer for Red Dead Redemption 2"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+reddeadredemption2-helper-2026 = "reddeadredemption2_helper_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
